@@ -23,4 +23,4 @@ Izzy Lera - Problem 3a, 3b. Code and slides
         1. If you have access to a jupyter notebook upload the file Project2_Question3_Final.ipynb along with the datasets folder and run each code block
         2. If not download the datasets folder along with the Project2_Question3_Final.py file and run that instead. Make sure to install the following python
         libraries: numpy, matplotlib, and pandas. 
-        AI Disclaimer: Used AI to convert the .ipynb file into a .py file
+        AI Disclaimer: Used AI to convert the .ipynb file into a .py file as well helping upload the data correctly for python
