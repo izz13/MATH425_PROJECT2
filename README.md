@@ -43,12 +43,34 @@ Izzy Lera - Problem 3a, 3b. Code and slides
         AI Disclaimer: Used AI to convert the .ipynb file into a .py file as well helping upload the data correctly for python
 
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-G Cannon - Problem 4a, 4b, 4c. Code and slides
+G Cannon - Problem 4a, 4b, 4c, 5a. Code and slides
     
-    Evolution of Partisanship in the United States Senate
+    Evolution of Partisanship in the United States Senate, Senate Party Classification Using SVD
 
     How To Run G's files (Python 3 with numpy, pandas, and matplotlib installed):
         Place the Senate votes folder in the same directory as this
         file, then run:
         python3 Question_4.py
         AI Disclaimer: Used ChatGPT to help with uploading data files to python 
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Joshua Muhammad - 5b. Code and slides
+
+    Senate Party Classification Using SVD
+
+    How To Run Joshua's files (Python 3 with numpy, pandas, and matplotlib installed):
+        Place the Senate votes folder in the same directory as this
+        file, then run:
+        python3 Question_5.py
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Winter Jimenez Blas - 5c. Code and slides
+
+    Senate Party Classification Using SVD
+
+    How To Run Winter's files (Python 3 with numpy, pandas, and matplotlib installed):
+        Place the Senate votes folder in the same directory as this
+        file, then run:
+        python3 Question_5.py
+
+
