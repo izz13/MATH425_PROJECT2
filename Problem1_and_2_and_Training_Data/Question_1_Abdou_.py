@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
 """
 Problem 1: k-means clustering where k = 2 for malignant / benign breast tumors
 (Wisconsin Diagnostic Breast Cancer data)
@@ -57,15 +55,17 @@ def run_Kmeans(X, Xv, name):
 
     km = KMeans(n_clusters=2, n_init=10, random_state=0).fit(X)
     lab = km.labels_          # cluster (0 or 1) of each training patient
+    labv = km.predict(Xv)     # closest cluster (0 or 1) of each validation patient
     cluster = np.array([1 if np.sum(b[lab == j]) >= 0 else -1 for j in range(2)])
 
     ytr = cluster[lab]             # the labels for the training patients
-    yp = cluster[km.predict(Xv)]   # the predicted labels for the validation patients
+    yp = cluster[labv]             # the predicted labels for the validation patients
 
     print('')
     print(f'--- {name} ---') # Just to keep things seperated in the output
     print('')
 
+    print('Training data clusters:')
     for j in range(2):
 
         nm = np.sum((lab == j) & (b == 1))
@@ -80,6 +80,18 @@ def run_Kmeans(X, Xv, name):
           f' accuracy {100 * np.mean(ytr == b):.2f}%')
     
     print('')
+
+    # Same count for the validation patients, using the cluster each one was assigned to
+    print('Validation data clusters:')
+    for j in range(2):
+
+        nm = np.sum((labv == j) & (y == 1))
+        nb = np.sum((labv == j) & (y == -1))
+        print('')
+
+        print(f'Cluster {j}: {nm + nb} patients ({nm} malignant, {nb} benign)'
+              f' -> labeled {cluster[j]:+d}')
+        print('')
 
     print(f'Validation: {np.sum(yp != y)} of {len(y)} misclassified,'
           f' accuracy {100 * np.mean(yp == y):.2f}%')
